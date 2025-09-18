@@ -1,3 +1,5 @@
+package DataTypes;
+
 public class DataTypes {
     // TODO TASK 1: fix this code so that it passes the test in DataTypesTest.java
     public static long sum(int[] numbers) {
